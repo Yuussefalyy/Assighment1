@@ -1,0 +1,375 @@
+<!-- (A)
+1- const result = Number("123") + 7;
+console.log(result); // 130
+
+
+
+
+
+2-function checkFalsy(value) {
+  if (!value) {
+    return "Invalid";
+  }
+  return "Valid";
+}
+
+console.log(checkFalsy(0)); // "Invalid"
+
+
+
+
+
+
+3- for (let i = 1; i <= 10; i++) {
+  if (i % 2 === 0) {
+    continue; // Skip even numbers
+  }
+  console.log(i);
+}
+
+1
+3
+5
+7
+9
+
+
+
+4- const getEvenNumbers = arr => arr.filter(num => num % 2 === 0);
+
+console.log(getEvenNumbers([1, 2, 3, 4, 5])); 
+// Output: [2, 4]
+
+
+
+
+
+
+5-const mergeArrays = (arr1, arr2) => [...arr1, ...arr2];
+
+console.log(mergeArrays([1, 2, 3], [4, 5, 6]));
+// Output: [1, 2, 3, 4, 5, 6]
+
+
+
+
+
+
+
+6- function getDay(num) {
+  switch (num) {
+    case 1:
+      return "Sunday";
+    case 2:
+      return "Monday";
+    case 3:
+      return "Tuesday";
+    case 4:
+      return "Wednesday";
+    case 5:
+      return "Thursday";
+    case 6:
+      return "Friday";
+    case 7:
+      return "Saturday";
+    default:
+      return "Invalid day";
+  }
+}
+
+console.log(getDay(2)); // "Monday"
+
+
+
+
+
+
+
+
+7-const getStringLengths = arr => arr.map(str => str.length);
+
+console.log(getStringLengths(["a", "ab", "abc"]));
+// Output: [1, 2, 3]
+
+
+
+
+
+
+
+
+
+
+
+8-function checkDivisible(num) {
+  if (num % 3 === 0 && num % 5 === 0) {
+    return "Divisible by both";
+  }
+  return "Not divisible by both";
+}
+
+console.log(checkDivisible(15)); // "Divisible by both"
+
+
+
+
+
+
+
+
+
+
+
+9-const square = num => num * num;
+
+console.log(square(5)); // 25
+
+
+
+
+
+
+
+
+
+
+
+10- const formatPerson = ({ name, age }) => {
+  return `${name} is ${age} years old`;
+};
+
+const person = { name: "John", age: 25 };
+console.log(formatPerson(person)); 
+// Output: "John is 25 years old"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+11-const sum = (...numbers) => {
+  return numbers.reduce((total, num) => total + num, 0);
+};
+
+console.log(sum(1, 2, 3, 4, 5)); 
+// Output: 15
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+12-function delayedSuccess() {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve("Success");
+    }, 3000);
+  });
+}
+
+// الاستخدام
+delayedSuccess().then(message => console.log(message));
+// Output "Success"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+13-const findLargest = arr => Math.max(...arr);
+
+console.log(findLargest([1, 3, 7, 2, 4]));
+// Output: 7
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+14-const getKeys = obj => Object.keys(obj);
+
+const person = { name: "John", age: 30 };
+console.log(getKeys(person)); 
+// Output: ["john", "30"]
+
+
+
+
+
+
+
+
+
+
+
+
+15-const splitWords = str => str.split(" ");
+
+console.log(splitWords("The quick brown fox")); 
+// Output: ["The", "quick", "brown", "fox"]
+ -->
+
+
+
+
+
+
+
+
+
+
+
+
+ <!-- 
+ (B)
+ 
+ 1-
+ 
+ (forEach)
+
+Cannot use break or continue.
+
+Cannot use await inside.
+
+Use when: You just want to process every element.
+ 
+(for...of)
+
+Loops over any iterable (array, string, etc.).
+
+Can use break, continue, and await.
+
+Use when: You need control over the loop or async operations
+ 
+ 
+ 
+ 
+ 2-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 3-
+ 
+ 
+ == 
+
+Compares values only.
+
+Does type coercion → meaning it converts the two values to the same type before comparing.
+
+
+
+
+
+===
+
+Compares value AND type.
+
+No type coercion
+ 
+
+
+
+4-
+
+try-catch is used in JavaScript to handle errors without stopping the entire program.
+
+Why try-catch is important in async code:
+
+Async operations can fail (like network/API errors), and try-catch prevents the program from crashing.
+
+It catches errors from await, which would otherwise stop the whole function.
+
+It keeps error handling clean and organized, making the code easier to debug.
+
+
+
+
+
+
+
+5-
+Type Conversion: You change the type manually.
+
+
+Type Coercion: JavaScript changes the type automatically.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
